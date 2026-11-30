@@ -457,8 +457,8 @@ class App {
       // ⬇️ AQUÍ PEGAS EL LINK DE LA IMAGEN DE CADA CATEGORÍA
 // El "name" debe ser IGUAL a la categoría de tus productos
 const homeCats = [
-    { name: "Nike",    img: "https://cdn.phototourl.com/anon/2026-11-30-bd56bb7d-92f0-4842-a273-fbbcc8effde1.jpg" },
-    { name: "Adidas",        img: "https://cdn.phototourl.com/anon/2026-11-30-f91acdf9-251e-4376-a1f5-6c41c7f1882c.jpg" }, 
+    { name: "Nike",    img: "https://cdn.phototourl.com/anon/2026-11-30-a97a1bc4-bd3a-4e64-9fde-2ffd072c067a.jpg" },
+    { name: "Adidas",        img: "https://cdn.phototourl.com/anon/2026-11-30-b2a12b43-5c97-4dcb-9ed8-0ffc6321b457.jpg" }, 
 ];
 const catsGrid = document.getElementById("home-categories");
 catsGrid.innerHTML = "";
