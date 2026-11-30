@@ -722,7 +722,7 @@ homeCats.forEach(cat => {
             const orderId = await createOrderInDb(this.currentUser ? this.currentUser.uid : null, this.cart, total);
 
             // Generar contenido exclusivo del mensaje de WhatsApp (sin precios en la lista de ítems)
-            let msg = `Hola EloHims.\nQuiero realizar la compra de los siguientes productos:\n`;
+            let msg = `Hola ManreiSport.\nQuiero realizar la compra de los siguientes productos:\n`;
             this.cart.forEach(item => {
                 msg += `• ${item.quantity}x ${item.name}\n`;
                 msg += `  Desc: ${item.desc}\n\n`; // <--- Esto añade la descripción
